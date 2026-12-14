@@ -762,7 +762,7 @@ if (!("onpagereveal" in window)) {
   const sendLabel = form.querySelector(".cf__send-label");
   const serverErr = form.querySelector(".cf__server-err");
   const count = form.querySelector(".cf-count b");
-  const ENDPOINT = "https://formsubmit.co/ajax/intelofey@atomicmail.io";
+  const ENDPOINT = "https://formsubmit.co/ajax/intelotfey@atomicmail.io";
   const t = (k) => i18n.t(k);
   let attempted = false, closing = 0;
 
@@ -893,7 +893,7 @@ if (!("onpagereveal" in window)) {
     } catch (err) {
       console.warn("contact form:", err);
       const offline = !navigator.onLine || err.name === "AbortError" || err instanceof TypeError;
-      serverErr.innerHTML = `${t(offline ? "cf.err.network" : "cf.err.server")} <a href="mailto:intelofey@atomicmail.io?subject=${encodeURIComponent("intelotfi · " + data.topic)}&body=${encodeURIComponent(data.message)}">intelofey@atomicmail.io</a>`;
+      serverErr.innerHTML = `${t(offline ? "cf.err.network" : "cf.err.server")} <a href="mailto:intelotfey@atomicmail.io?subject=${encodeURIComponent("intelotfi · " + data.topic)}&body=${encodeURIComponent(data.message)}">intelotfey@atomicmail.io</a>`;
       serverErr.hidden = false;
     } finally {
       clearTimeout(timer);
