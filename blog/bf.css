@@ -6,23 +6,32 @@
 
 /* the accent: Breachify orange, dark enough for small text on white (4.9:1) */
 body[data-series="breachify"] {
-  --red: #b8541d;
-  --accent-dark: #ef8148;   /* the same orange, lifted for dark surfaces */
+  --red: #007f95;
+  --accent-dark: #35d5e8;   /* bright cyan for dark glass and controls */
 }
 /* the site's own mark keeps its red */
-[data-series="breachify"] .logo__cursor { background: #e10600; }
+[data-series="breachify"] .logo__cursor { background: #007f95; }
 [data-series="breachify"] .ambient {
   background:
-    radial-gradient(60% 40% at 90% 0%, rgba(194, 90, 32, 0.07), transparent 70%),
-    radial-gradient(40% 30% at 0% 10%, rgba(29, 33, 66, 0.05), transparent 70%);
+    radial-gradient(60% 40% at 90% 0%, rgba(0, 160, 184, 0.09), transparent 70%),
+    radial-gradient(40% 30% at 0% 10%, rgba(29, 33, 66, 0.035), transparent 70%);
 }
-[data-series="breachify"] .chapnav__ch.is-current { box-shadow: 0 2px 12px rgba(184, 84, 29, 0.35); }
+[data-series="breachify"] .chapnav__ch.is-current { box-shadow: 0 2px 12px rgba(0, 127, 149, 0.3); }
 /* on dark glass the darker orange is too quiet: lift it */
 [data-series="breachify"] .dock__mid .dock__k b,
 [data-series="breachify"] .continue__k b,
 [data-series="breachify"] .zoom__index { color: var(--accent-dark); }
 [data-series="breachify"] .dock__dots span.is-current::after { background: var(--accent-dark); }
 [data-series="breachify"] .continue__item.is-current .continue__k::after { color: var(--red); }
+
+/* Cyan accents; screenshots and other embedded artwork remain untouched. */
+[data-series="breachify"] ::selection { background: #007f95; color: #fff; }
+[data-series="breachify"] .note__icon { color: #007f95; }
+[data-series="breachify"] .note__k,
+[data-series="breachify"] .scrolly__n,
+[data-series="breachify"] .scrolly__count b { color: #007f95; }
+[data-series="breachify"] .flow__tab[aria-selected="true"] .flow__n { background: #007f95; }
+[data-series="breachify"] .bfui { --bf-orange: #00a6bd; --bf-orange-hi: #32d9eb; --bf-orange-ink: #35d5e8; --bf-orange-soft: rgba(0, 190, 215, .15); --bf-orange-line: rgba(0, 190, 215, .48); }
 
 /* the accent: Antercept violet, dark enough for small text on white */
 body[data-series="antercept"] {

@@ -1312,7 +1312,10 @@ ul { list-style: none; }
 .preai__foot { display: flex; justify-content: flex-end; margin-top: clamp(28px, 3vw, 56px); }
 
 @media (max-width: 768px) {
-  .preai__manifesto { grid-template-columns: 1fr; row-gap: 16px; }
+  .preai .sec__head,
+  .preai__foot,
+  .preai__card a > :not(.preai__media) { padding-inline: var(--inner); }
+  .preai__manifesto { grid-template-columns: 1fr; row-gap: 16px; margin-inline: var(--inner); }
   .preai__grid { grid-template-columns: 1fr; }
   .preai__foot { justify-content: flex-start; }
 }

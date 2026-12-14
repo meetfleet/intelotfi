@@ -54,7 +54,7 @@
   let audience='personal';
   let company=personal,step=0,furthest=0,selected=0,included=new Set(),reviewed=new Set();
   const plural=(n,one,many=one+'s')=>n+' '+(n===1?one:many);
-  root.innerHTML=`<header class="bg-top"><span class="bg-brand">${BFUI.logo()} breachify <span>/ guided demo</span></span><span class="bg-sample">Sample data</span></header><div class="bg-workspace"><nav class="bg-progress" aria-label="Demo steps"></nav><div class="bg-main"><div class="bg-content"></div><footer class="bg-bottom"><span data-guide-status role="status" aria-live="polite">Choose a personal or company example to get started.</span><button type="button" data-guide-action="restart">Start again ↺</button></footer></div></div>`;
+  root.innerHTML=`<header class="bg-top"><span class="bg-brand">${BFUI.logo()} assmasher™ <span>/ guided demo</span></span><span class="bg-sample">Sample data</span></header><div class="bg-workspace"><nav class="bg-progress" aria-label="Demo steps"></nav><div class="bg-main"><div class="bg-content"></div><footer class="bg-bottom"><span data-guide-status role="status" aria-live="polite">Choose a personal or company example to get started.</span><button type="button" data-guide-action="restart">Start again ↺</button></footer></div></div>`;
   const $=s=>root.querySelector(s);
   function announce(text){$('[data-guide-status]').textContent=text;}
   function render(focus=false){

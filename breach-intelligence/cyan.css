@@ -1,0 +1,73 @@
+/* Shared Breachify cyan theme for the overview, chapter articles and demos.
+   Original product screenshots and other image assets are deliberately untouched. */
+:root { --bf-cyan: #007f95; --bf-cyan-bright: #35d5e8; --bf-cyan-pale: #effbfd; }
+
+/* Editorial chapter pages */
+body[data-series="breachify"] {
+  --red: var(--bf-cyan);
+  --accent-dark: var(--bf-cyan-bright);
+}
+body[data-series="breachify"] ::selection { background: var(--bf-cyan); color: #fff; }
+body[data-series="breachify"] .logo__cursor { background: var(--bf-cyan); }
+body[data-series="breachify"] .ambient {
+  background: radial-gradient(60% 40% at 90% 0%, rgba(0, 166, 189, .09), transparent 70%),
+              radial-gradient(40% 30% at 0% 10%, rgba(29, 33, 66, .035), transparent 70%);
+}
+body[data-series="breachify"] .chapnav__ch.is-current { box-shadow: 0 2px 12px rgba(0, 127, 149, .3); }
+body[data-series="breachify"] .note__icon,
+body[data-series="breachify"] .note__k,
+body[data-series="breachify"] .scrolly__n,
+body[data-series="breachify"] .scrolly__count b { color: var(--bf-cyan); }
+body[data-series="breachify"] .flow__tab[aria-selected="true"] .flow__n { background: var(--bf-cyan); }
+
+/* Landing page: legible ink, restrained cyan accents and crisp card geometry */
+.bf-logo > span { background: var(--bf-cyan-bright); }
+.bf-hero h1 em { color: var(--bf-cyan-bright); }
+.bf-hero .bf-eyebrow { color: #9be8f0; }
+.bf-hero-sub { color: #d3e4e7; }
+.bf-visit { background: var(--bf-cyan-bright); border-color: var(--bf-cyan-bright); color: #09252b; border-radius: 4px; }
+.bf-visit:hover { background: #75e4ef; }
+.bf-link { border-color: var(--bf-cyan); }
+.bf-guided-section { background: #effbfd; border-color: #bdeaf0; }
+.bf-story-list li, .bf-simple-steps li, .bf-plain, .bf-audiences article { border-color: #c8e8ec; }
+.bf-audiences article { background: #f7fdfe; border-radius: 6px; }
+.bf-story-image { border-radius: 3px; }
+.bf-hero h1, .bf-section-head h2, .bf-plain h2, .bf-audiences h2,
+.bf-story-list h3, .bf-simple-steps h3 { color: #102c32; }
+.bf-hero h1 { color: #faf8f4; }
+.bf-simple-steps li > span, .bf-eyebrow { color: var(--bf-cyan); }
+.bf-hero .bf-eyebrow { color: #9be8f0; }
+.bf-link, .bf-read, .bf-plain-copy .bf-link { color: #006f82; }
+.bf-hero .bf-link, .bf-closing .bf-link { color: #75e4ef; border-color: #35d5e8; }
+.bf-closing { border-top: 3px solid #00a6bd; }
+.bf-closing .bf-eyebrow { color: #75e4ef; }
+
+/* Shared interactive simulator palette */
+.bg {
+  --db-orange: #00a6bd;
+  --db-dim: #b8c9cc;
+  border-color: #28717c;
+}
+.bg-sample, .bg-evidence-label > span { color: #63dcea; background: rgba(0, 190, 215, .15); border-color: rgba(0, 190, 215, .45); }
+.bg-progress button[aria-current], .bg-company[aria-pressed="true"], .bg-finding[aria-pressed="true"], .bg-action:has(input:checked), .bg-audience button[aria-pressed="true"] {
+  border-color: #00a6bd;
+}
+.bg-progress button[aria-current], .bg-company[aria-pressed="true"], .bg-finding[aria-pressed="true"], .bg-audience button[aria-pressed="true"] {
+  color: #60ddeb;
+  background-color: rgba(0, 166, 189, .14);
+}
+.bg-primary { background: #00a6bd; border-color: #00a6bd; color: #061b20; border-radius: 4px; }
+.bg-primary:hover:not(:disabled) { background: #35d5e8; }
+.bg-secondary, .bg-company, .bg-finding, .bg-action, .bg-explanation { border-radius: 5px; }
+.bg-action input { accent-color: #00a6bd; }
+.bg-next { background: rgba(0, 166, 189, .1); border-color: rgba(0, 166, 189, .32); }
+.bg-next h5, .bg-count b, .bg-start-row p > span, .bg-bottom > button, .bg-handover .bg-kicker { color: #58d7e5; }
+.bg-brand i { border-color: #35d5e8; border-radius: 2px; }
+.bg button:focus-visible, .bg input:focus-visible, .bg summary:focus-visible { outline-color: #35d5e8; }
+.bfui {
+  --bf-orange: #00a6bd;
+  --bf-orange-hi: #35d5e8;
+  --bf-orange-ink: #35d5e8;
+  --bf-orange-soft: rgba(0, 190, 215, .15);
+  --bf-orange-line: rgba(0, 190, 215, .48);
+}

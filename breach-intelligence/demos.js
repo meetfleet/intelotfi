@@ -331,7 +331,7 @@
         $(body, "[data-progress]").hidden = true;
         const ready = $(body, "[data-ready]");
         ready.hidden = false;
-        ready.innerHTML = `<div class="dm-readout" role="status">${U.icon("mail")}<b> Your export is ready</b><div>Simulated email from Breachify: kestrel.example ${label}, ${U.fmt(Math.min(counts[range], 300000))} results. Available in your account for 7 days. No email is sent.</div></div><div class="bf-banner"><div><b>Your Zip Files</b><div class="bf-mono">20261014_kestrel.example_${label}.zip</div><span data-expiry>Expires in 7 days</span></div></div><div class="dm-controls" style="margin-top:16px">${button("Download sample CSV", "data-download", true)}<span class="bf-dim">5 fictional rows · CSV preview of the archive</span></div>`;
+        ready.innerHTML = `<div class="dm-readout" role="status">${U.icon("mail")}<b> Your export is ready</b><div>Simulated email from assmasher™: kestrel.example ${label}, ${U.fmt(Math.min(counts[range], 300000))} results. Available in your account for 7 days. No email is sent.</div></div><div class="bf-banner"><div><b>Your Zip Files</b><div class="bf-mono">20261014_kestrel.example_${label}.zip</div><span data-expiry>Expires in 7 days</span></div></div><div class="dm-controls" style="margin-top:16px">${button("Download sample CSV", "data-download", true)}<span class="bf-dim">5 fictional rows · CSV preview of the archive</span></div>`;
         const download = $(body, "[data-download]");
         download.focus({ preventScroll: true });
         download.addEventListener("click", () => {

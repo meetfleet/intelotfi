@@ -41,7 +41,7 @@
       ["Documents", "file", null],
       ["Settings", "settings", "operations.html#settings"],
     ];
-    app.innerHTML = `<div class="con-top"><span class="con-brand">${U.logo()}breachify</span><span class="bf-badge bf-badge--orange">Sample data</span><span class="con-avatar" aria-label="Fictional analyst">JM</span></div><div class="con-layout"><nav class="con-sidebar" aria-label="Product destinations">${destinations.map(([name, ico], i) => `<button type="button" data-nav="${i}" aria-label="${name}" ${i === 1 ? 'aria-current="page"' : ""}>${U.icon(ico)}<span>${name}</span></button>`).join("")}</nav><div class="con-main" tabindex="-1"></div></div><div class="bf-toasts con-toasts"></div>`;
+    app.innerHTML = `<div class="con-top"><span class="con-brand">${U.logo()}assmasher™</span><span class="bf-badge bf-badge--orange">Sample data</span><span class="con-avatar" aria-label="Fictional analyst">JM</span></div><div class="con-layout"><nav class="con-sidebar" aria-label="Product destinations">${destinations.map(([name, ico], i) => `<button type="button" data-nav="${i}" aria-label="${name}" ${i === 1 ? 'aria-current="page"' : ""}>${U.icon(ico)}<span>${name}</span></button>`).join("")}</nav><div class="con-main" tabindex="-1"></div></div><div class="bf-toasts con-toasts"></div>`;
     const main = app.querySelector(".con-main"),
       toasts = app.querySelector(".con-toasts");
     const finish = (step) => {

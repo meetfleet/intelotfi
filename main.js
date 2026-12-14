@@ -762,7 +762,7 @@ if (!("onpagereveal" in window)) {
   const sendLabel = form.querySelector(".cf__send-label");
   const serverErr = form.querySelector(".cf__server-err");
   const count = form.querySelector(".cf-count b");
-  const ENDPOINT = "https://formsubmit.co/ajax/hamzades7@gmail.com";
+  const ENDPOINT = "https://formsubmit.co/ajax/intelofey@atomicmail.io";
   const t = (k) => i18n.t(k);
   let attempted = false, closing = 0;
 
@@ -893,7 +893,7 @@ if (!("onpagereveal" in window)) {
     } catch (err) {
       console.warn("contact form:", err);
       const offline = !navigator.onLine || err.name === "AbortError" || err instanceof TypeError;
-      serverErr.innerHTML = `${t(offline ? "cf.err.network" : "cf.err.server")} <a href="mailto:hamzades7@gmail.com?subject=${encodeURIComponent("intelotfi · " + data.topic)}&body=${encodeURIComponent(data.message)}">hamzades7@gmail.com</a>`;
+      serverErr.innerHTML = `${t(offline ? "cf.err.network" : "cf.err.server")} <a href="mailto:intelofey@atomicmail.io?subject=${encodeURIComponent("intelotfi · " + data.topic)}&body=${encodeURIComponent(data.message)}">intelofey@atomicmail.io</a>`;
       serverErr.hidden = false;
     } finally {
       clearTimeout(timer);
@@ -1183,22 +1183,32 @@ if (!("onpagereveal" in window)) {
 })();
 
 /* ---------- Portfolio tiles: each film loops on its own while it is on screen ----------
-   The films carry preload="none", so nothing downloads until a tile scrolls into
-   view, and each one pauses again once it leaves. With reduced motion the poster stays. */
+   The films autoplay and loop continuously while in view without requiring hover. */
 
-if (!reduceMotion) {
+{
   const tiles = new Map();
+  const markPlaying = (card, video) => {
+    if (!video.paused && video.readyState >= 2) card.classList.add("is-playing");
+  };
   const io = new IntersectionObserver((entries) => {
     for (const e of entries) {
       const video = tiles.get(e.target);
-      if (e.isIntersecting) video.play().catch(() => {});
-      else video.pause();
+      if (e.isIntersecting) {
+        video.play().then(() => markPlaying(e.target, video)).catch(() => {});
+      } else {
+        video.pause();
+      }
     }
-  }, { threshold: 0.15 });
+  }, { threshold: 0.1, rootMargin: "150px 0px" });
   document.querySelectorAll(".preai__card").forEach((card) => {
     const video = card.querySelector("video");
     if (!video) return;
-    video.addEventListener("playing", () => card.classList.add("is-playing"), { once: true });
+    video.autoplay = true;
+    video.loop = true;
+    video.muted = true;
+    video.playsInline = true;
+    video.addEventListener("playing", () => card.classList.add("is-playing"));
+    markPlaying(card, video);
     tiles.set(card, video);
     io.observe(card);
   });
